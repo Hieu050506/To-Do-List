@@ -1,0 +1,104 @@
+body {
+  background: #f6f8fa;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+img[alt="Titel Todo List"] {
+  display: block;
+  margin: 32px auto 16px auto;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  object-fit: cover;
+  background: #fff;
+}
+.input-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 32px 0 16px 0;
+}
+
+#taskInput {
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+#taskInput:focus {
+  border: 1.5px solid #007bff;
+}
+
+button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.task-item {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 14px 18px;
+  margin: 0 auto 10px auto;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-actions button {
+  margin-left: 2px;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.task-actions button:nth-child(1) {
+  background: orange;
+}
+.task-actions button:nth-child(1):hover {
+  background: #218838;
+}
+.task-actions button:nth-child(2) {
+  background: #ffc107;
+  color: #333;
+}
+.task-actions button:nth-child(2):hover {
+  background: #e0a800;
+}
+.task-actions button:nth-child(3) {
+  background: #dc3545;
+}
+.task-actions button:nth-child(3):hover {
+  background: #b21f2d;
+}
+
+.task-item span[style*="color: green"] {
+  font-weight: bold;
+}
+
+#taskStats {
+  max-width: 600px;
+  margin: 0 auto 24px auto;
+  background: #e9ecef;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 16px;
+  color: #333;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
